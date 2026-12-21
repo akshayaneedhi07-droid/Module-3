@@ -22,12 +22,7 @@ for i in items:
         l.append(i)
 print(l)
 ## Output
-import re
-l=[]
-items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
-for i in items:
-    if not re.search(r'e',i):
-        l.append(i)
-print(l)
+<img width="513" height="202" alt="image" src="https://github.com/user-attachments/assets/ca9293a1-099a-4020-9966-3e241042570e" />
+
 ## Result
 Successfully wrote a Python program that filters out and returns all elements from a list that do not contain the letter 'e', using regular expressions (regex).
