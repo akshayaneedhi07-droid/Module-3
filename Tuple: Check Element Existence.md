@@ -14,8 +14,7 @@ tuple_=eval(input())
 print('n' in tuple_)
 print('8' in tuple_)
 ## Output
-tuple_=eval(input())
-print('n' in tuple_)
-print('8' in tuple_)
+<img width="513" height="202" alt="image" src="https://github.com/user-attachments/assets/285d8cdc-8b5e-4456-b919-7778f6b951c6" />
+
 ## Result
 Successfully wrote a Python program that checks if the element 'n' and the element 8 exist within a given tuple.
